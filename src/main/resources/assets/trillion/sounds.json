@@ -1,0 +1,83 @@
+{
+  "piston": {
+    "subtitle": "subtitles.trillion.piston",
+    "sounds": [
+      {
+        "name": "minecraft:block.piston.extend",
+        "type": "event"
+      }
+    ]
+  },
+  "boom": {
+    "subtitle": "subtitles.trillion.boom",
+    "sounds": [
+      {
+        "name": "minecraft:entity.generic.explode",
+        "type": "event"
+      }
+    ]
+  },
+  "buy": {
+    "subtitle": "subtitles.trillion.buy",
+    "sounds": [
+      {
+        "name": "minecraft:entity.experience_orb.pickup",
+        "type": "event"
+      }
+    ]
+  },
+  "deny": {
+    "subtitle": "subtitles.trillion.deny",
+    "sounds": [
+      {
+        "name": "minecraft:entity.villager.no",
+        "type": "event"
+      }
+    ]
+  },
+  "suck": {
+    "subtitle": "subtitles.trillion.suck",
+    "sounds": [
+      {
+        "name": "minecraft:entity.breeze.inhale",
+        "type": "event"
+      }
+    ]
+  },
+  "anomaly": {
+    "subtitle": "subtitles.trillion.anomaly",
+    "sounds": [
+      {
+        "name": "minecraft:block.amethyst_block.chime",
+        "type": "event"
+      }
+    ]
+  },
+  "wave": {
+    "subtitle": "subtitles.trillion.wave",
+    "sounds": [
+      {
+        "name": "minecraft:entity.warden.sonic_boom",
+        "type": "event"
+      }
+    ]
+  },
+  "shop_open": {
+    "subtitle": "subtitles.trillion.shop_open",
+    "sounds": [
+      {
+        "name": "minecraft:block.ender_chest.open",
+        "type": "event"
+      }
+    ]
+  },
+  "ufo": {
+    "subtitle": "subtitles.trillion.ufo",
+    "sounds": [
+      {
+        "name": "minecraft:block.beacon.ambient",
+        "type": "event"
+      }
+    ]
+  }
+}

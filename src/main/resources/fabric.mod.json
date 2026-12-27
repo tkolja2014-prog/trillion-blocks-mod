@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "trillion",
+  "version": "${version}",
+  "name": "Trillion Blocks",
+  "description": "Mine one trillion blocks: super shop, events, tools, workers and machines.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "ua.trillion.TrillionMod"
+    ],
+    "client": [
+      "ua.trillion.client.TrillionClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
